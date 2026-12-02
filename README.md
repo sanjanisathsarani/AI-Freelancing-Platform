@@ -14,7 +14,7 @@ The AI Freelancing Platform is a full-stack web application and relational datab
 ## Project Structure
 - `database/` – MySQL schema, sample data, and advanced SQL scripts (`ai_freelance_platform.sql`).
 - `documentation/` – ER diagrams, relational mapping, 3NF normalization, and SQL testing documentation.
-- `web_application/` – Complete PHP, HTML, CSS, and JavaScript source code (`assets/`, `client/`, `config/`, `freelancer/`, `includes/`, and `screenshots/`).
+- `web_application/` – Complete PHP, HTML, CSS, and JavaScript source code (`assets/`, `client/`, `config/`, `freelancer/`, `includes/`,`uploads/` and `screenshots/`).
 
 ## Technologies Used
 - **Frontend:** HTML5, CSS3, JavaScript
